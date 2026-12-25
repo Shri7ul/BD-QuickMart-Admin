@@ -1,3 +1,5 @@
+> Mirror of `admin-web` in Shri7ul/BD-Quickmart-. Do not edit here; changes are synced from the main repo.
+
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
